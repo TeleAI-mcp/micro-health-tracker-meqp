@@ -1,2 +1,3 @@
-# micro-health-tracker-meqp
-Automated issue comment bot repository
+# Micro Health Tracker Meqp
+
+Automated issue comment bot repository.
